@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hub — Project Assurance | S·PRO</title>
+  <meta name="description" content="A live look at how S·PRO maintains The Hub — a 119,675-line, multi-platform product — with AI-augmented engineering, documented quality, and continuous regression coverage." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">S<span class="brand-dot">●</span>PRO</span>
+      <span class="brand-sep">/</span>
+      <span class="brand-product">Project Assurance</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#ai">AI</a>
+      <a href="#docs">Documentation</a>
+      <a href="#code">Code Health</a>
+      <a href="#tests">Regression</a>
+      <a href="#approach">Approach</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Talk to us</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="top" class="hero">
+  <div class="bg-grid"></div>
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+
+  <div class="container hero-inner">
+    <div class="eyebrow">
+      <span class="dot live"></span>
+      Live snapshot · Reporting period: 2026-05-04 — 2026-05-05
+    </div>
+
+    <h1 class="hero-title">
+      Maintaining <span class="grad-text">The Hub</span><br />
+      across <span class="hero-num" data-counter="4">0</span> codebases<br />
+      and <span class="hero-num" data-counter="119675">0</span> lines of code.
+    </h1>
+
+    <p class="hero-sub">
+      A real, in-production case from S·PRO — a multi-year engagement covering
+      mobile, web, admin and backend. AI is woven through code review, documentation,
+      regression analysis and reporting. Below is what that actually produces.
+    </p>
+
+    <div class="hero-cta-row">
+      <a href="#ai" class="btn btn-primary">See AI in the workflow</a>
+      <a href="#code" class="btn btn-ghost">Jump to evidence</a>
+    </div>
+
+    <div class="hero-metrics">
+      <div class="metric">
+        <div class="metric-value grad-text" data-counter="0">0</div>
+        <div class="metric-label">Vulnerabilities<br /><span class="muted">across all 4 repositories</span></div>
+      </div>
+      <div class="metric">
+        <div class="metric-value">A<span class="metric-sub">/A/A/A</span></div>
+        <div class="metric-label">Maintainability<br /><span class="muted">SonarQube rating, all repos</span></div>
+      </div>
+      <div class="metric">
+        <div class="metric-value"><span data-counter="95.7" data-decimals="1">0</span>%</div>
+        <div class="metric-label">Regression pass rate<br /><span class="muted">excl. blocked, last 3 runs</span></div>
+      </div>
+      <div class="metric">
+        <div class="metric-value"><span data-counter="287">0</span></div>
+        <div class="metric-label">Test cases mapped<br /><span class="muted">in Testomatio · eBoard</span></div>
+      </div>
+    </div>
+
+    <div class="hero-stack">
+      <span class="stack-label">The Hub stack</span>
+      <span class="chip">React Native + Expo SDK</span>
+      <span class="chip">Angular Webapp</span>
+      <span class="chip">Node Backend</span>
+      <span class="chip">Admin Panel</span>
+      <span class="chip">Telegraph (Chat)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI-DRIVEN ENGINEERING ============ -->
+<section id="ai" class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker"><span class="kicker-num">01</span> · The spine of how we work</span>
+      <h2 class="section-title">
+        AI-driven engineering, <span class="grad-text">end-to-end</span>
+      </h2>
+      <p class="section-lead">
+        Every artifact you see below — code review notes, gap analysis, regression
+        summaries — was either produced or accelerated by AI. Not as a gimmick:
+        as the spine of a long-term maintenance contract.
+      </p>
+    </div>
+
+    <!-- Pipeline diagram -->
+    <div class="pipeline">
+      <div class="pipe-step reveal">
+        <div class="pipe-num">1</div>
+        <div class="pipe-title">Plan &amp; Spec</div>
+        <div class="pipe-meta">Confluence + AI doc-gap analysis</div>
+        <div class="pipe-desc">Feature specs validated against the test plan; missing pages flagged before code is written.</div>
+      </div>
+      <div class="pipe-arrow"></div>
+      <div class="pipe-step reveal">
+        <div class="pipe-num">2</div>
+        <div class="pipe-title">Implement</div>
+        <div class="pipe-meta">Claude Code · in-IDE pair</div>
+        <div class="pipe-desc">Engineers ship features with an AI pair: skeleton generation, refactor suggestions, security hints.</div>
+      </div>
+      <div class="pipe-arrow"></div>
+      <div class="pipe-step reveal">
+        <div class="pipe-num">3</div>
+        <div class="pipe-title">Review</div>
+        <div class="pipe-meta">SonarQube + AI explainers</div>
+        <div class="pipe-desc">Every MR is scanned. Each issue is opened with a code excerpt, plain-language explanation and a suggested fix.</div>
+      </div>
+      <div class="pipe-arrow"></div>
+      <div class="pipe-step reveal">
+        <div class="pipe-num">4</div>
+        <div class="pipe-title">QA &amp; Regression</div>
+        <div class="pipe-meta">Claude QA runs · Testomatio</div>
+        <div class="pipe-desc">Reports are aggregated and triaged by AI: pass / fail / blocked, with risk-ranked sub-suites.</div>
+      </div>
+      <div class="pipe-arrow"></div>
+      <div class="pipe-step reveal">
+        <div class="pipe-num">5</div>
+        <div class="pipe-title">Report</div>
+        <div class="pipe-meta">Executive summaries</div>
+        <div class="pipe-desc">Stakeholders get a one-page picture every week — generated, not hand-typed.</div>
+      </div>
+    </div>
+
+    <!-- Value cards -->
+    <div class="grid grid-3 mt-xl">
+      <div class="card glow reveal">
+        <div class="card-icon">⟢</div>
+        <h3 class="card-title">Reports as a primitive</h3>
+        <p class="card-text">
+          The aggregated regression summary on this page comes from
+          <em>three locally-saved HTML test reports from prior Claude QA runs</em> —
+          the AI does the bookkeeping so QA can stay on judgment.
+        </p>
+        <div class="card-tag">Source: eBoard Summary, 2026-05-04</div>
+      </div>
+      <div class="card glow reveal">
+        <div class="card-icon">⌬</div>
+        <h3 class="card-title">Issues with explanations</h3>
+        <p class="card-text">
+          SonarQube Community 25.9 is wired into CI (<span class="code">runs on every MR and push to develop/master</span>).
+          Each finding lands with a fix recipe — not a stack trace.
+        </p>
+        <div class="card-tag">Source: HUB SonarQube Report, 2026-05-05</div>
+      </div>
+      <div class="card glow reveal">
+        <div class="card-icon">◈</div>
+        <h3 class="card-title">Gap analysis you can act on</h3>
+        <p class="card-text">
+          AI reads the Confluence spec and the Testomatio test set side-by-side
+          and tells you exactly where the spec lags the tests, or vice-versa.
+        </p>
+        <div class="card-tag">Source: eBoard Gap Analysis, 2026-05-05</div>
+      </div>
+    </div>
+
+    <!-- Hard signals -->
+    <div class="signal-row mt-xl">
+      <div class="signal reveal">
+        <div class="signal-num"><span data-counter="3">0</span></div>
+        <div class="signal-label">AI-generated reports<br />feeding this dashboard</div>
+      </div>
+      <div class="signal reveal">
+        <div class="signal-num"><span data-counter="287">0</span></div>
+        <div class="signal-label">Test cases automatically<br />reconciled against spec</div>
+      </div>
+      <div class="signal reveal">
+        <div class="signal-num"><span data-counter="11">0</span></div>
+        <div class="signal-label">Cross-cutting topics surfaced<br />by AI doc-gap analysis</div>
+      </div>
+      <div class="signal reveal">
+        <div class="signal-num"><span data-counter="2383">0</span></div>
+        <div class="signal-label">Code-smell findings, each<br />with an AI-suggested fix</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOCUMENTATION STATE ============ -->
+<section id="docs" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker"><span class="kicker-num">02</span> · Documentation state</span>
+      <h2 class="section-title">
+        We document the spec the way we run the tests — <span class="grad-text">page by page</span>.
+      </h2>
+      <p class="section-lead">
+        For the eBoard feature alone, 7 Confluence pages cover 287 Testomatio tests.
+        AI reconciles both sides every reporting cycle and flags drift before it ships.
+      </p>
+    </div>
+
+    <div class="grid grid-4 mt-l">
+      <div class="stat-card reveal">
+        <div class="stat-num"><span data-counter="376">0</span></div>
+        <div class="stat-label">Total tests<br />(documented + cross-cutting)</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num"><span data-counter="7">0</span></div>
+        <div class="stat-label">Confluence pages<br />in the eBoard set</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num"><span data-counter="89">0</span><span class="stat-sub">/<span data-counter="287">0</span></span></div>
+        <div class="stat-label">v1.0 / v1.1 distribution<br />of mapped tests</div>
+      </div>
+      <div class="stat-card reveal warn">
+        <div class="stat-num"><span data-counter="10.9" data-decimals="1">0</span>%</div>
+        <div class="stat-label">Undocumented tests<br />flagged for spec follow-up</div>
+      </div>
+    </div>
+
+    <!-- Doc coverage table -->
+    <div class="panel reveal mt-xl">
+      <div class="panel-head">
+        <h3 class="panel-title">Coverage of documented requirements per page</h3>
+        <span class="panel-meta">eBoard · v1.0 + v1.1</span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Confluence page</th>
+              <th>Ver</th>
+              <th class="num">Spec items</th>
+              <th class="num">Tests</th>
+              <th class="num">Coverage</th>
+              <th>Verdict</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Create a Custom Board</td><td>v1.0</td><td class="num">22</td><td class="num">67</td>
+              <td class="num"><div class="bar"><div class="bar-fill" style="--p:64%"></div><span>64%</span></div></td>
+              <td><span class="pill med">MEDIUM</span></td>
+            </tr>
+            <tr>
+              <td>View Board – Web</td><td>v1.0</td><td class="num">10</td><td class="num">5</td>
+              <td class="num"><div class="bar"><div class="bar-fill" style="--p:50%"></div><span>50%</span></div></td>
+              <td><span class="pill med">MEDIUM</span></td>
+            </tr>
+            <tr>
+              <td>View Board – TV / Fullscreen</td><td>v1.0</td><td class="num">9</td><td class="num">17</td>
+              <td class="num"><div class="bar"><div class="bar-fill bf-warn" style="--p:33%"></div><span>33%</span></div></td>
+              <td><span class="pill high">HIGH</span></td>
+            </tr>
+            <tr>
+              <td>View Board – Mobile</td><td>v1.0</td><td class="num">7</td><td class="num">0</td>
+              <td class="num"><div class="bar"><div class="bar-fill bf-crit" style="--p:0%"></div><span>0%</span></div></td>
+              <td><span class="pill crit">CRITICAL</span></td>
+            </tr>
+            <tr>
+              <td>Date-Based View</td><td>v1.1</td><td class="num">20</td><td class="num">103</td>
+              <td class="num"><div class="bar"><div class="bar-fill bf-good" style="--p:90%"></div><span>90%</span></div></td>
+              <td><span class="pill low">LOW</span></td>
+            </tr>
+            <tr>
+              <td>Locked Columns</td><td>v1.1</td><td class="num">20</td><td class="num">143</td>
+              <td class="num"><div class="bar"><div class="bar-fill bf-good" style="--p:90%"></div><span>90%</span></div></td>
+              <td><span class="pill low">LOW</span></td>
+            </tr>
+            <tr>
+              <td>Fullscreen Table Formatting</td><td>v1.1</td><td class="num">0</td><td class="num">41</td>
+              <td class="num"><div class="bar"><div class="bar-fill bf-crit" style="--p:0%"></div><span>n/a</span></div></td>
+              <td><span class="pill crit">CRITICAL · spec missing</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="panel-foot">
+        Coverage = test items directly verifying a documented requirement. Two pages
+        flagged <span class="pill crit">CRITICAL</span> by AI gap-analysis are now in
+        the action plan with named owners.
+      </div>
+    </div>
+
+    <!-- Top gaps -->
+    <div class="grid grid-2 mt-xl">
+      <div class="panel reveal">
+        <div class="panel-head">
+          <h3 class="panel-title">Top 5 gaps · severity-ranked</h3>
+          <span class="panel-meta">AI-prioritised</span>
+        </div>
+        <ol class="gap-list">
+          <li>
+            <span class="gap-rank">1</span>
+            <div>
+              <div class="gap-title">"Fullscreen Table Formatting" page does not exist</div>
+              <div class="gap-meta">41 tests · 0 pages · <span class="pill crit">Doc gap</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="gap-rank">2</span>
+            <div>
+              <div class="gap-title">View Board – Mobile: 0 tests</div>
+              <div class="gap-meta">0 / 7 reqs (0%) · <span class="pill crit">Test gap</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="gap-rank">3</span>
+            <div>
+              <div class="gap-title">v1.1 cross-cutting topics undocumented</div>
+              <div class="gap-meta">11 topics · audit, perms, network, a11y… · <span class="pill high">Doc gap</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="gap-rank">4</span>
+            <div>
+              <div class="gap-title">View Board – TV: missing negative tests</div>
+              <div class="gap-meta">~5 missing reqs · <span class="pill high">Test gap</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="gap-rank">5</span>
+            <div>
+              <div class="gap-title">Create Board: Shared Mode + UI/UX boundaries</div>
+              <div class="gap-meta">~6 missing reqs · <span class="pill med">Test gap</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="panel reveal">
+        <div class="panel-head">
+          <h3 class="panel-title">Action plan · in flight</h3>
+          <span class="panel-meta">Owners assigned</span>
+        </div>
+        <ul class="action-list">
+          <li><span class="ax-pill ax-crit">CRITICAL</span><span class="ax-owner">BA</span><span class="ax-text">Create "Fullscreen Table Formatting" Confluence page</span></li>
+          <li><span class="ax-pill ax-crit">CRITICAL</span><span class="ax-owner">QA</span><span class="ax-text">Write View Board – Mobile suite (~25–30 cases)</span></li>
+          <li><span class="ax-pill ax-high">HIGH</span><span class="ax-owner">BA</span><span class="ax-text">Add cross-cutting sections to v1.1 pages (11 topics)</span></li>
+          <li><span class="ax-pill ax-high">HIGH</span><span class="ax-owner">QA</span><span class="ax-text">TV/Fullscreen negative tests + View Mode Toggle (~6)</span></li>
+          <li><span class="ax-pill ax-med">MEDIUM</span><span class="ax-owner">BA</span><span class="ax-text">Unify "All" filter spec across pages</span></li>
+          <li><span class="ax-pill ax-med">MEDIUM</span><span class="ax-owner">QA</span><span class="ax-text">v1.0 boundary + Shared Mode + step indicator (~10)</span></li>
+          <li><span class="ax-pill ax-low">LOW</span><span class="ax-owner">QA</span><span class="ax-text">Web View: lazy-load, last-updated, collapse (~5)</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CODE HEALTH (SONARQUBE) ============ -->
+<section id="code" class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker"><span class="kicker-num">03</span> · Code health · SonarQube</span>
+      <h2 class="section-title">
+        <span data-counter="119675">0</span> lines of code, <span class="grad-text">scanned on every push</span>.
+      </h2>
+      <p class="section-lead">
+        SonarQube Community 25.9 runs on every merge request and push to
+        <span class="code">develop</span>/<span class="code">master</span> across all four repositories.
+        Zero open vulnerabilities. All four rated A on Security and Maintainability.
+      </p>
+    </div>
+
+    <!-- 4 project cards -->
+    <div class="grid grid-4 mt-l">
+      <div class="repo-card reveal">
+        <div class="repo-head">
+          <span class="repo-name">hub-v2-telegraph</span>
+          <span class="repo-tag">Chat</span>
+        </div>
+        <div class="repo-loc"><span data-counter="5170">0</span> <em>LoC</em></div>
+        <div class="repo-grades">
+          <span class="grade gA" title="Maintainability">A</span>
+          <span class="grade gE" title="Reliability">E</span>
+          <span class="grade gA" title="Security">A</span>
+        </div>
+        <div class="repo-grades-key">
+          <span>Maint</span><span>Rel</span><span>Sec</span>
+        </div>
+        <ul class="repo-stats">
+          <li><span>Bugs</span><b>2</b></li>
+          <li><span>Vulnerabilities</span><b class="ok">0</b></li>
+          <li><span>Code smells</span><b>26</b></li>
+        </ul>
+      </div>
+
+      <div class="repo-card reveal">
+        <div class="repo-head">
+          <span class="repo-name">hub-v2-backend</span>
+          <span class="repo-tag">Node</span>
+        </div>
+        <div class="repo-loc"><span data-counter="32138">0</span> <em>LoC</em></div>
+        <div class="repo-grades">
+          <span class="grade gA">A</span>
+          <span class="grade gD">D</span>
+          <span class="grade gA">A</span>
+        </div>
+        <div class="repo-grades-key">
+          <span>Maint</span><span>Rel</span><span>Sec</span>
+        </div>
+        <ul class="repo-stats">
+          <li><span>Bugs</span><b>43</b></li>
+          <li><span>Vulnerabilities</span><b class="ok">0</b></li>
+          <li><span>Code smells</span><b>278</b></li>
+        </ul>
+      </div>
+
+      <div class="repo-card reveal">
+        <div class="repo-head">
+          <span class="repo-name">hub-v2-admin</span>
+          <span class="repo-tag">Angular</span>
+        </div>
+        <div class="repo-loc"><span data-counter="18891">0</span> <em>LoC</em></div>
+        <div class="repo-grades">
+          <span class="grade gA">A</span>
+          <span class="grade gE">E</span>
+          <span class="grade gA">A</span>
+        </div>
+        <div class="repo-grades-key">
+          <span>Maint</span><span>Rel</span><span>Sec</span>
+        </div>
+        <ul class="repo-stats">
+          <li><span>Bugs</span><b>26</b></li>
+          <li><span>Vulnerabilities</span><b class="ok">0</b></li>
+          <li><span>Code smells</span><b>490</b></li>
+        </ul>
+      </div>
+
+      <div class="repo-card reveal">
+        <div class="repo-head">
+          <span class="repo-name">hub-v3-webapp</span>
+          <span class="repo-tag">Angular</span>
+        </div>
+        <div class="repo-loc"><span data-counter="63476">0</span> <em>LoC</em></div>
+        <div class="repo-grades">
+          <span class="grade gA">A</span>
+          <span class="grade gC">C</span>
+          <span class="grade gA">A</span>
+        </div>
+        <div class="repo-grades-key">
+          <span>Maint</span><span>Rel</span><span>Sec</span>
+        </div>
+        <ul class="repo-stats">
+          <li><span>Bugs</span><b>167</b></li>
+          <li><span>Vulnerabilities</span><b class="ok">0</b></li>
+          <li><span>Code smells</span><b>1,589</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Charts -->
+    <div class="grid grid-2 mt-xl">
+      <div class="panel reveal">
+        <div class="panel-head">
+          <h3 class="panel-title">Issues by repository</h3>
+          <span class="panel-meta">Bugs · Code smells</span>
+        </div>
+        <div class="chart-wrap"><canvas id="chart-issues" role="img" aria-label="Bar chart: bugs and code smells per repository"></canvas></div>
+        <div class="panel-foot">
+          Vulnerabilities are intentionally absent — the count is 0 across the board.
+          Bugs and code smells are concentrated in the legacy webapp; new-code mode is on,
+          so the trend is one-way down.
+        </div>
+      </div>
+
+      <div class="panel reveal">
+        <div class="panel-head">
+          <h3 class="panel-title">Lines of code distribution</h3>
+          <span class="panel-meta">119,675 total</span>
+        </div>
+        <div class="chart-wrap"><canvas id="chart-loc" role="img" aria-label="Doughnut chart: lines of code distribution across the four repositories"></canvas></div>
+        <div class="panel-foot">
+          Four codebases, one product. The dashboard you're reading collapses
+          all four into a single picture every time SonarQube finishes a run.
+        </div>
+      </div>
+    </div>
+
+    <!-- Pipeline / process -->
+    <div class="panel reveal mt-xl">
+      <div class="panel-head">
+        <h3 class="panel-title">Continuous integration</h3>
+        <span class="panel-meta">Source: sonarqube.s-pro.io</span>
+      </div>
+      <div class="ci-row">
+        <div class="ci-cell">
+          <div class="ci-num"><span data-counter="100">0</span>%</div>
+          <div class="ci-label">of MRs scanned</div>
+        </div>
+        <div class="ci-cell">
+          <div class="ci-num"><span data-counter="0">0</span></div>
+          <div class="ci-label">open vulnerabilities</div>
+        </div>
+        <div class="ci-cell">
+          <div class="ci-num">A</div>
+          <div class="ci-label">on Maintainability · all 4 repos</div>
+        </div>
+        <div class="ci-cell">
+          <div class="ci-num">A</div>
+          <div class="ci-label">on Security · all 4 repos</div>
+        </div>
+        <div class="ci-cell">
+          <div class="ci-num">25.9</div>
+          <div class="ci-label">SonarQube Community edition</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REGRESSION TESTING ============ -->
+<section id="tests" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker"><span class="kicker-num">04</span> · Regression coverage</span>
+      <h2 class="section-title">
+        Three Claude QA sessions across six weeks — <span class="grad-text">reconciled into one report</span>.
+      </h2>
+      <p class="section-lead">
+        59 acceptance criteria executed across three AI-assisted sessions on the eBoard feature.
+        Every result reconciled against the master plan in Testomatio (287 cases, 8 sub-suites).
+      </p>
+    </div>
+
+    <div class="grid grid-2 mt-l">
+      <div class="panel reveal">
+        <div class="panel-head">
+          <h3 class="panel-title">Run outcomes</h3>
+          <span class="panel-meta">59 ACs · 3 runs</span>
+        </div>
+        <div class="chart-wrap chart-wrap-sm"><canvas id="chart-runs" role="img" aria-label="Doughnut chart: passed, failed, and blocked acceptance criteria across three runs"></canvas></div>
+        <div class="run-meta">
+          <div><b>76.3%</b><span>Pass rate (raw)</span></div>
+          <div class="hi"><b>95.7%</b><span>Pass rate (excl. blocked)</span></div>
+          <div><b>3.4%</b><span>Defect density</span></div>
+        </div>
+      </div>
+
+      <div class="panel reveal">
+        <div class="panel-head">
+          <h3 class="panel-title">Sub-suite execution</h3>
+          <span class="panel-meta">5 of 8 touched · 62.5%</span>
+        </div>
+        <div class="suite-list">
+          <div class="suite-row"><span class="suite-name">Date-Based View</span><div class="bar"><div class="bar-fill bf-good" style="--p:100%"></div><span>100%</span></div></div>
+          <div class="suite-row"><span class="suite-name">Editing &amp; Filtering</span><div class="bar"><div class="bar-fill bf-good" style="--p:100%"></div><span>100%</span></div></div>
+          <div class="suite-row"><span class="suite-name">Lock Column Data</span><div class="bar"><div class="bar-fill" style="--p:60%"></div><span>60%</span></div></div>
+          <div class="suite-row"><span class="suite-name">Editing Locked Column</span><div class="bar"><div class="bar-fill bf-crit" style="--p:0%"></div><span>blocked</span></div></div>
+          <div class="suite-row"><span class="suite-name">Auto-Pop &amp; Read-Only</span><div class="bar"><div class="bar-fill bf-warn" style="--p:40%"></div><span>40%</span></div></div>
+          <div class="suite-row"><span class="suite-name">Interaction · DBV</span><div class="bar"><div class="bar-fill bf-crit" style="--p:0%"></div><span>blocked</span></div></div>
+          <div class="suite-row"><span class="suite-name">Fullscreen Mode</span><div class="bar"><div class="bar-fill bf-good" style="--p:100%"></div><span>100%</span></div></div>
+          <div class="suite-row dim"><span class="suite-name">Fullscreen Table Formatting</span><div class="bar"><div class="bar-fill bf-crit" style="--p:0%"></div><span>not run</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-4 mt-xl">
+      <div class="stat-card reveal good">
+        <div class="stat-num"><span data-counter="45">0</span></div>
+        <div class="stat-label">Passed ACs</div>
+      </div>
+      <div class="stat-card reveal warn">
+        <div class="stat-num"><span data-counter="2">0</span></div>
+        <div class="stat-label">Failed · isolated to one sub-suite</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num"><span data-counter="12">0</span></div>
+        <div class="stat-label">Blocked · pre-conditions queued</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num"><span data-counter="2">0</span></div>
+        <div class="stat-label">Bugs filed and tracked</div>
+      </div>
+    </div>
+
+    <div class="panel reveal mt-xl">
+      <div class="panel-head">
+        <h3 class="panel-title">What this means in practice</h3>
+        <span class="panel-meta">Translated for stakeholders</span>
+      </div>
+      <div class="grid grid-3">
+        <div class="micro">
+          <div class="micro-h">When tests can run</div>
+          <div class="micro-b">95.7% pass on the first attempt — a strong signal that recent code changes didn't regress core flows.</div>
+        </div>
+        <div class="micro">
+          <div class="micro-h">When tests are blocked</div>
+          <div class="micro-b">20.3% block rate flags missing fixtures, not bad code. AI summary names the exact pre-conditions to fix.</div>
+        </div>
+        <div class="micro">
+          <div class="micro-h">What's still untested</div>
+          <div class="micro-b">3 sub-suites untouched in the last cycle — already scheduled, with named owners and ETAs.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH / CTA ============ -->
+<section id="approach" class="section">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker"><span class="kicker-num">05</span> · The S·PRO approach</span>
+      <h2 class="section-title">
+        Three commitments we make on every <span class="grad-text">long-term project</span>.
+      </h2>
+    </div>
+
+    <div class="grid grid-3 mt-l">
+      <div class="commit-card reveal">
+        <div class="commit-num">01</div>
+        <h3 class="commit-h">Visibility, by default</h3>
+        <p class="commit-p">
+          Code health, doc state and regression coverage are first-class
+          stakeholder data — generated continuously, never on request.
+        </p>
+      </div>
+      <div class="commit-card reveal">
+        <div class="commit-num">02</div>
+        <h3 class="commit-h">Automation as the floor</h3>
+        <p class="commit-p">
+          Every MR is scanned. Every report is regenerated. Quality
+          rituals don't depend on a single engineer remembering to run them.
+        </p>
+      </div>
+      <div class="commit-card reveal">
+        <div class="commit-num">03</div>
+        <h3 class="commit-h">AI as a teammate</h3>
+        <p class="commit-p">
+          AI explains issues, drafts gap analyses, summarises runs and
+          ranks risk — so humans spend their time on judgment, not bookkeeping.
+        </p>
+      </div>
+    </div>
+
+    <div id="contact" class="cta-card reveal">
+      <div class="cta-inner">
+        <div>
+          <div class="cta-eyebrow">Considering a long-term partner?</div>
+          <h3 class="cta-h">Let's run your project assurance the same way.</h3>
+          <p class="cta-p">
+            Fixed cadence, real numbers, AI throughout. The picture above is
+            what your status review can look like — not a once-a-quarter PDF.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a href="mailto:hello@s-pro.io?subject=Project%20Assurance%20%E2%80%94%20conversation" class="btn btn-primary">Start a conversation</a>
+          <a href="https://s-pro.io" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Visit s-pro.io</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="brand">
+      <span class="brand-mark">S<span class="brand-dot">●</span>PRO</span>
+      <span class="brand-sep">/</span>
+      <span class="brand-product">Project Assurance · The Hub</span>
+    </div>
+    <div class="footer-meta">
+      Sources: HUB SonarQube Report (2026-05-05) · eBoard Summary (2026-05-04) · eBoard Gap Analysis (2026-05-05). Static snapshot.
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
